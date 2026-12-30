@@ -11,6 +11,7 @@ Soubory jsou rozdělené na části a nejsou určené k ručnímu stažení. Ka�
 ## Zdroje
 
 - Mapová data: © přispěvatelé [OpenStreetMap](https://www.openstreetmap.org/copyright), licence ODbL
+- Povrchy a zeleň podél trati odvozené z Ortofota ČR, © ČÚZK (CC BY 4.0)
 - Textury a modely: ambientCG, Poly Haven, OpenGameArt (volná díla)
 - Zvuky (Freesound, CC0): felix.blume 165845, avakas 197118 a 197121, JotrainG 662553, chungus43A 705377, ostatní vyrobené pro hru
 - Hlasy hlášení: umělý hlas Supertonic (Supertone Inc.)
